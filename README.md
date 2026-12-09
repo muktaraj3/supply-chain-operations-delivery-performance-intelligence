@@ -93,6 +93,26 @@ An interactive six-page Power BI dashboard was developed to present the findings
 5. **Profitability & Discounts** – Profitability patterns, loss-making order items and discount-band analysis.
 6. **Strategic Insights & Recommendations** – Key findings and suggested actions for operational and financial improvement.
 
+### Dashboard Preview
+
+#### 1. Executive Overview
+![Executive Overview](screenshots/01-ExecutiveOverview.png)
+
+#### 2. Delivery & Shipping Performance
+![Delivery & Shipping Performance](screenshots/02-DeliveryShippingPerformance.png)
+
+#### 3. Geographic Performance
+![Geographic Performance](screenshots/03-GeographicPerformance.png)
+
+#### 4. Product & Department Performance
+![Product & Department Performance](screenshots/04-ProductDepartmentPerformance.png)
+
+#### 5. Profitability & Discounts
+![Profitability & Discounts](screenshots/05-ProfitabilityDiscounts.png)
+
+#### 6. Strategic Insights & Recommendations
+![Strategic Insights & Recommendations](screenshots/06-StrategicInsightsRecommendations.png)
+
 ## Key Findings
 
 ### Delivery & Shipping Performance
