@@ -152,12 +152,24 @@ These recommendations are based on observed patterns in the dataset and should b
 supply-chain-operations-delivery-performance-intelligence/
 │
 ├── sql/
+│   ├── 01-TableCreation.sql
+│   ├── 02-Cleaning.sql
+│   ├── 03-CleanTable.sql
+│   ├── 04-CheckingRelationships.sql
+│   ├── 05-BusinessAnalysis.sql
 │   └── README.md
 │
 ├── power-bi/
+│   ├── supply-chain-operations-delivery-performance-intelligence.pbix
 │   └── README.md
 │
 ├── screenshots/
+│   ├── 01-ExecutiveOverview.png
+│   ├── 02-DeliveryShippingPerformance.png
+│   ├── 03-GeographicPerformance.png
+│   ├── 04-ProductDepartmentPerformance.png
+│   ├── 05-ProfitabilityDiscounts.png
+│   ├── 06-StrategicInsightsRecommendations.png
 │   └── README.md
 │
 ├── documentation/
