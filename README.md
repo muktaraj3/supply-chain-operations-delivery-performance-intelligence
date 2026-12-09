@@ -130,7 +130,7 @@ An interactive six-page Power BI dashboard was developed to present the findings
 - Three products recorded negative cumulative profit.
 
 ### Profitability & Discounts
-- Overall average profit margin
+- Overall average profit margin was 10.78%.
 - 18.71% of order items were loss-making.
 - Average profit per order item generally declined across higher discount bands, from 26.67 with no discount to 18.41 in the   21–25% discount band.
 
