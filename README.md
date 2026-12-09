@@ -173,9 +173,8 @@ supply-chain-operations-delivery-performance-intelligence/
 │   └── README.md
 │
 ├── documentation/
-    └── Project-Methodology.md
-│   └── README.md
-│
+│   ├── README.md
+│   └── Project-Methodology.md
 └── README.md
 ```
 
@@ -193,12 +192,6 @@ supply-chain-operations-delivery-performance-intelligence/
 - Shipping delay and the dataset's delivery-status classification are separate measures.
 - Relationships between discount levels and profitability indicate associations, not necessarily causation.
 - Products with negative cumulative profit are not necessarily loss-making on every individual order item.
-
-## Project Status
-
-**Analysis and dashboard development completed.**
-
-Repository documentation and supporting project files are being organised for portfolio presentation.
 
 ## Project Documentation
 
