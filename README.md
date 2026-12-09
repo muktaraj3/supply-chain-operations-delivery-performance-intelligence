@@ -198,3 +198,7 @@ supply-chain-operations-delivery-performance-intelligence/
 **Analysis and dashboard development completed.**
 
 Repository documentation and supporting project files are being organised for portfolio presentation.
+
+## Project Documentation
+
+For details on the project workflow, data preparation, validation, metric definitions and data limitations, see the [Project Methodology](documentation/Project-Methodology.md).
