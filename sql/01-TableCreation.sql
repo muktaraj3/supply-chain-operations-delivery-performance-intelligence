@@ -1,0 +1,68 @@
+DROP TABLE IF EXISTS raw.supply_chain;
+
+CREATE TABLE raw.supply_chain(
+transaction_type TEXT,
+days_for_shipping_real TEXT,
+days_for_shipment_scheduled TEXT,
+benefit_per_order	TEXT,
+sales_per_customer TEXT,
+delivery_status	TEXT,
+late_delivery_risk TEXT,
+category_id TEXT,
+category_name TEXT,
+customer_city	TEXT,
+customer_country	TEXT,
+customer_email TEXT,
+customer_fname	TEXT,
+customer_id	TEXT,
+customer_lname	TEXT,
+customer_password TEXT,
+customer_segment TEXT,
+customer_state	TEXT,
+customer_street	TEXT,
+customer_zipcode	TEXT,
+department_id	TEXT,
+department_name TEXT,
+latitude TEXT,
+longitude TEXT,
+market	TEXT,
+order_city	TEXT,
+order_country	TEXT,
+order_customer_id	TEXT,
+order_date TEXT,
+order_id	TEXT,
+order_item_cardprod_id	TEXT,
+order_item_discount	TEXT,
+order_item_discount_rate	TEXT,
+order_item_id TEXT,
+order_item_product_price	TEXT,
+order_item_profit_ratio	TEXT,
+order_item_quantity TEXT,
+sales	TEXT,
+order_item_total	TEXT,
+order_profit_per_order	TEXT,
+order_region	TEXT,
+order_state	TEXT,
+order_status	TEXT,
+order_zipcode	TEXT,
+product_card_id	TEXT,
+product_category_id	TEXT,
+product_description	TEXT,
+product_image	TEXT,
+product_name	TEXT,
+product_price	TEXT,
+product_status	TEXT,
+shipping_date	TEXT,
+shipping_mode TEXT
+);
+
+SELECT * FROM raw.supply_chain LIMIT 10 ;
+
+SELECT column_name, data_type
+FROM information_schema.columns
+WHERE table_schema = 'raw'
+	AND table_name = 'supply_chain'
+ORDER BY ordinal_position;
+
+SELECT COUNT(*) AS total_records
+FROM raw.supply_chain;
